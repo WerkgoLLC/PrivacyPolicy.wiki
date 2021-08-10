@@ -86,7 +86,7 @@ When we have no ongoing legitimate business need to process your personal inform
 7. DO WE COLLECT INFORMATION FROM MINORS?
 In Short: We do not knowingly collect data from or market to children under 16 years of age.
 
-Our services are not intended for—and we do not direct them to—anyone under 16 years of age. We do not knowingly solicit data from or market to children under 16 years of age. In addition, we may limit how we collect, use, and store some of the information for users between 16 and 18 years old. In some cases, this means we will be unable to provide certain functionality to these users. If we learn that personal information from users less than 16 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records. If you become aware of any data we may have collected from children under age 16 years of age, please contact us at contact@sponges.app.
+Our services are not intended for—and we do not direct them to—anyone under 16 years of age. We do not knowingly solicit data from or market to children under 16 years of age. In addition, we may limit how we collect, use, and store some of the information for users between 16 and 18 years old. In some cases, this means we will be unable to provide certain functionality to these users. If we learn that personal information from users less than 16 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records. If you become aware of any data we may have collected from children under age 16 years of age, please contact us at support@werkgo.com.
 
 8. WHAT ARE YOUR PRIVACY RIGHTS?
 In Short: You may review, change, or terminate your account at any time.
@@ -105,7 +105,7 @@ In Short: Yes, if you are a resident of California, you are granted specific rig
 
 California Civil Code Section 1798.83, also known as the "Shine The Light" law, permits our users who are California residents to request and obtain from us, once a year and free of charge, information about categories of personal information (if any) we disclosed to third parties for direct marketing purposes and the names and addresses of all third parties with which we shared personal information in the immediately preceding calendar year. If you are a California resident and would like to make such a request, please submit your request in writing to us using the contact information provided below.
 
-If you are under 18 years of age, reside in California, and have a registered account with Sponges, you have the right to request removal of unwanted data that you publicly post on the app. To request removal of such data, please contact us using the contact information provided below, and include the email address associated with your account and a statement that you reside in California. We will make sure the data is not publicly displayed on the app, but please be aware that the data may not be completely or comprehensively removed from all our systems (e.g. backups, etc.).
+If you are under 18 years of age, reside in California, and have a registered account with Werkgo, you have the right to request removal of unwanted data that you publicly post on the app. To request removal of such data, please contact us using the contact information provided below, and include the email address associated with your account and a statement that you reside in California. We will make sure the data is not publicly displayed on the app, but please be aware that the data may not be completely or comprehensively removed from all our systems (e.g. backups, etc.).
 
 11. DO WE MAKE UPDATES TO THIS NOTICE?
 In Short: Yes, we will update this notice as necessary to stay compliant with relevant laws.
@@ -113,7 +113,7 @@ In Short: Yes, we will update this notice as necessary to stay compliant with re
 We may update this privacy notice from time to time. The updated version will be indicated by an updated "Revised" date and the updated version will be effective as soon as it is accessible. If we make material changes to this privacy notice, we may notify you either by prominently posting a notice of such changes or by directly sending you a notification. We encourage you to review this privacy notice frequently to be informed of how we are protecting your information.
 
 12. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?
-If you have questions or comments about this notice, you may email us at contact@sponges.app.
+If you have questions or comments about this notice, you may email us at support@werkgo.com.
 
 13. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?
 Based on the applicable laws of your country, you may have the right to request access to the personal information we collect from you, change that information, or delete it in some circumstances. To request to review, update, or delete your personal information, please submit a request form by clicking here. We will respond to your request within 30 days. This privacy policy was created using Termly’s Privacy Policy Generator.
